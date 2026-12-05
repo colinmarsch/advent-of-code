@@ -42,7 +42,7 @@ fun main() {
     return sum
   }
 
-  val input = readInput("twentytwentyfour/day01", "Day01_input")
+  val input = readInput("twentytwentyfour/day01", "Day01_input.txt")
   println(part1(input))
   println(part2(input))
 }
